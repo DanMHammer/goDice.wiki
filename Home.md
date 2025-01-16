@@ -1,2 +1,2 @@
 Welcome to the goDice wiki!
-![33%](images/images.svg)
+![coverage](https://img.shields.io/badge/foo-50%25-blue)
