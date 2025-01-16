@@ -1,2 +1,2 @@
 Welcome to the goDice wiki!
-![image](images/images.svg)
+![33%](images/images.svg)
