@@ -1,1 +1,1 @@
-https://img.shields.io/badge/foo-90%25-green
+![cov](https://img.shields.io/badge/foo-90%25-green)
